@@ -1,0 +1,386 @@
+{
+    "auto-aliasing": {
+        "resources": {
+            "netbird_account_settings": {
+                "current": "netbird:index/accountSettings:AccountSettings",
+                "majorVersion": 1,
+                "fields": {
+                    "jwt_allow_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_dns_settings": {
+                "current": "netbird:index/dnsSettings:DnsSettings",
+                "majorVersion": 1,
+                "fields": {
+                    "disabled_management_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_group": {
+                "current": "netbird:index/group:Group",
+                "majorVersion": 1,
+                "fields": {
+                    "peers": {
+                        "maxItemsOne": false
+                    },
+                    "resources": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_nameserver_group": {
+                "current": "netbird:index/nameserverGroup:NameserverGroup",
+                "majorVersion": 1,
+                "fields": {
+                    "domains": {
+                        "maxItemsOne": false
+                    },
+                    "groups": {
+                        "maxItemsOne": false
+                    },
+                    "nameservers": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_network": {
+                "current": "netbird:index/network:Network",
+                "majorVersion": 1,
+                "fields": {
+                    "policies": {
+                        "maxItemsOne": false
+                    },
+                    "resources": {
+                        "maxItemsOne": false
+                    },
+                    "routers": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_network_resource": {
+                "current": "netbird:index/networkResource:NetworkResource",
+                "majorVersion": 1,
+                "fields": {
+                    "groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_network_router": {
+                "current": "netbird:index/networkRouter:NetworkRouter",
+                "majorVersion": 1,
+                "fields": {
+                    "peer_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_peer": {
+                "current": "netbird:index/peer:Peer",
+                "majorVersion": 1,
+                "fields": {
+                    "extra_dns_labels": {
+                        "maxItemsOne": false
+                    },
+                    "groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_policy": {
+                "current": "netbird:index/policy:Policy",
+                "majorVersion": 1,
+                "fields": {
+                    "rule": {
+                        "maxItemsOne": true,
+                        "elem": {
+                            "fields": {
+                                "destinations": {
+                                    "maxItemsOne": false
+                                },
+                                "port_ranges": {
+                                    "maxItemsOne": false
+                                },
+                                "ports": {
+                                    "maxItemsOne": false
+                                },
+                                "sources": {
+                                    "maxItemsOne": false
+                                }
+                            }
+                        }
+                    },
+                    "source_posture_checks": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_posture_check": {
+                "current": "netbird:index/postureCheck:PostureCheck",
+                "majorVersion": 1,
+                "fields": {
+                    "geo_location_check": {
+                        "fields": {
+                            "locations": {
+                                "maxItemsOne": false
+                            }
+                        }
+                    },
+                    "peer_network_range_check": {
+                        "fields": {
+                            "ranges": {
+                                "maxItemsOne": false
+                            }
+                        }
+                    },
+                    "process_check": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_route": {
+                "current": "netbird:index/route:Route",
+                "majorVersion": 1,
+                "fields": {
+                    "access_control_groups": {
+                        "maxItemsOne": false
+                    },
+                    "domains": {
+                        "maxItemsOne": false
+                    },
+                    "groups": {
+                        "maxItemsOne": false
+                    },
+                    "peer_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_setup_key": {
+                "current": "netbird:index/setupKey:SetupKey",
+                "majorVersion": 1,
+                "fields": {
+                    "auto_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_token": {
+                "current": "netbird:index/token:Token",
+                "majorVersion": 1
+            },
+            "netbird_user": {
+                "current": "netbird:index/user:User",
+                "majorVersion": 1,
+                "fields": {
+                    "auto_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            }
+        },
+        "datasources": {
+            "netbird_account_settings": {
+                "current": "netbird:index/getAccountSettings:getAccountSettings",
+                "majorVersion": 1,
+                "fields": {
+                    "jwt_allow_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_dns_settings": {
+                "current": "netbird:index/getDnsSettings:getDnsSettings",
+                "majorVersion": 1,
+                "fields": {
+                    "disabled_management_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_group": {
+                "current": "netbird:index/getGroup:getGroup",
+                "majorVersion": 1,
+                "fields": {
+                    "peers": {
+                        "maxItemsOne": false
+                    },
+                    "resources": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_nameserver_group": {
+                "current": "netbird:index/getNameserverGroup:getNameserverGroup",
+                "majorVersion": 1,
+                "fields": {
+                    "domains": {
+                        "maxItemsOne": false
+                    },
+                    "groups": {
+                        "maxItemsOne": false
+                    },
+                    "nameservers": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_network": {
+                "current": "netbird:index/getNetwork:getNetwork",
+                "majorVersion": 1,
+                "fields": {
+                    "policies": {
+                        "maxItemsOne": false
+                    },
+                    "resources": {
+                        "maxItemsOne": false
+                    },
+                    "routers": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_network_resource": {
+                "current": "netbird:index/getNetworkResource:getNetworkResource",
+                "majorVersion": 1,
+                "fields": {
+                    "groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_network_router": {
+                "current": "netbird:index/getNetworkRouter:getNetworkRouter",
+                "majorVersion": 1,
+                "fields": {
+                    "peer_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_peer": {
+                "current": "netbird:index/getPeer:getPeer",
+                "majorVersion": 1,
+                "fields": {
+                    "extra_dns_labels": {
+                        "maxItemsOne": false
+                    },
+                    "groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_peers": {
+                "current": "netbird:index/getPeers:getPeers",
+                "majorVersion": 1,
+                "fields": {
+                    "extra_dns_labels": {
+                        "maxItemsOne": false
+                    },
+                    "groups": {
+                        "maxItemsOne": false
+                    },
+                    "ids": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_policy": {
+                "current": "netbird:index/getPolicy:getPolicy",
+                "majorVersion": 1,
+                "fields": {
+                    "rule": {
+                        "maxItemsOne": false,
+                        "elem": {
+                            "fields": {
+                                "destinations": {
+                                    "maxItemsOne": false
+                                },
+                                "port_ranges": {
+                                    "maxItemsOne": false
+                                },
+                                "ports": {
+                                    "maxItemsOne": false
+                                },
+                                "sources": {
+                                    "maxItemsOne": false
+                                }
+                            }
+                        }
+                    },
+                    "source_posture_checks": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_posture_check": {
+                "current": "netbird:index/getPostureCheck:getPostureCheck",
+                "majorVersion": 1,
+                "fields": {
+                    "geo_location_check": {
+                        "fields": {
+                            "locations": {
+                                "maxItemsOne": false
+                            }
+                        }
+                    },
+                    "peer_network_range_check": {
+                        "fields": {
+                            "ranges": {
+                                "maxItemsOne": false
+                            }
+                        }
+                    },
+                    "process_check": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_route": {
+                "current": "netbird:index/getRoute:getRoute",
+                "majorVersion": 1,
+                "fields": {
+                    "access_control_groups": {
+                        "maxItemsOne": false
+                    },
+                    "domains": {
+                        "maxItemsOne": false
+                    },
+                    "groups": {
+                        "maxItemsOne": false
+                    },
+                    "peer_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_setup_key": {
+                "current": "netbird:index/getSetupKey:getSetupKey",
+                "majorVersion": 1,
+                "fields": {
+                    "auto_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            },
+            "netbird_token": {
+                "current": "netbird:index/getToken:getToken",
+                "majorVersion": 1
+            },
+            "netbird_user": {
+                "current": "netbird:index/getUser:getUser",
+                "majorVersion": 1,
+                "fields": {
+                    "auto_groups": {
+                        "maxItemsOne": false
+                    }
+                }
+            }
+        }
+    },
+    "auto-settings": {}
+}

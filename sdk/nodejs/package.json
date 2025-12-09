@@ -1,0 +1,27 @@
+{
+    "name": "@pulumi/netbird",
+    "version": "1.0.0-alpha.0+dev",
+    "description": "A Pulumi package for creating and managing netbird cloud resources.",
+    "keywords": [
+        "netbird",
+        "category/cloud"
+    ],
+    "homepage": "https://www.pulumi.com",
+    "repository": "https://github.com/jepomeroy/pulumi-netbird",
+    "license": "Apache-2.0",
+    "scripts": {
+        "build": "tsc"
+    },
+    "dependencies": {
+        "@pulumi/pulumi": "^3.142.0"
+    },
+    "devDependencies": {
+        "@types/node": "^18",
+        "typescript": "^4.3.5"
+    },
+    "pulumi": {
+        "resource": true,
+        "name": "netbird",
+        "version": "1.0.0-alpha.0+dev"
+    }
+}
